@@ -20,11 +20,15 @@ def send_email(to_email: str, subject: str, body_text: str, body_html: str | Non
             body_text,
         )
         if settings.ENVIRONMENT == "development":
+            import os
             from pathlib import Path
 
-            outbox = Path("dev_outbox.log")
-            with outbox.open("a", encoding="utf-8") as f:
-                f.write(f"--- TO: {to_email} | SUBJECT: {subject} ---\n{body_text}\n\n")
+            outbox = Path("/tmp/dev_outbox.log") if os.getenv("VERCEL") else Path("dev_outbox.log")
+            try:
+                with outbox.open("a", encoding="utf-8") as f:
+                    f.write(f"--- TO: {to_email} | SUBJECT: {subject} ---\n{body_text}\n\n")
+            except OSError:
+                pass
         return
 
     msg = EmailMessage()

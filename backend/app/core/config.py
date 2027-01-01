@@ -1,10 +1,22 @@
 """Application configuration loaded from environment variables."""
 
+import os
 from functools import lru_cache
 from typing import Literal
 
 from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+_DEFAULT_SQLITE_URL = (
+    "sqlite+aiosqlite:////tmp/phishguard_dev.db"
+    if os.getenv("VERCEL")
+    else "sqlite+aiosqlite:///./phishguard_dev.db"
+)
+_DEFAULT_SQLITE_SYNC_URL = (
+    "sqlite:////tmp/phishguard_dev.db"
+    if os.getenv("VERCEL")
+    else "sqlite:///./phishguard_dev.db"
+)
 
 
 class Settings(BaseSettings):
@@ -26,8 +38,8 @@ class Settings(BaseSettings):
     CORS_ORIGINS: list[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
 
     # Database (defaults to local SQLite for zero-config dev; override with PostgreSQL in .env/Docker)
-    DATABASE_URL: str = "sqlite+aiosqlite:///./phishguard_dev.db"
-    DATABASE_URL_SYNC: str = "sqlite:///./phishguard_dev.db"
+    DATABASE_URL: str = _DEFAULT_SQLITE_URL
+    DATABASE_URL_SYNC: str = _DEFAULT_SQLITE_SYNC_URL
 
     # Redis (set REDIS_URL=memory:// or a real redis:// URL)
     REDIS_URL: str = "redis://localhost:6379/0"

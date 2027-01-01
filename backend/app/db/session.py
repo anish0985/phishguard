@@ -27,17 +27,20 @@ AsyncSessionLocal = async_sessionmaker(
 )
 
 _redis_client: Redis | None = None
+_sqlite_initialized = False
 
 
 async def init_dev_database_if_sqlite() -> None:
     """Ensure local SQLite tables exist automatically when running without Postgres/Docker."""
-    if not _is_sqlite:
+    global _sqlite_initialized
+    if not _is_sqlite or _sqlite_initialized:
         return
     import app.models  # noqa: F401
     from app.db.base import Base
 
     async with engine.begin() as conn:
         await conn.run_sync(Base.metadata.create_all)
+    _sqlite_initialized = True
     logger.info("Initialized local SQLite database schema.")
 
 
@@ -86,6 +89,8 @@ async def close_connections() -> None:
 
 async def get_db() -> AsyncGenerator[AsyncSession, None]:
     """FastAPI dependency yielding an async SQLAlchemy session."""
+    if _is_sqlite and not _sqlite_initialized:
+        await init_dev_database_if_sqlite()
     async with AsyncSessionLocal() as session:
         try:
             yield session
