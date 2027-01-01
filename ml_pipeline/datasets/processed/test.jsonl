@@ -1,0 +1,14 @@
+{"text": "Please find the signed PDF contract attached for your records. Let me know if anything looks off.", "label": 0, "source": "starter_benign"}
+{"text": "Dropbox Share: Confidential Q4 Financial Report shared with you. Enter email password to decrypt http://dropbox-viewer-auth.xyz", "label": 1, "source": "starter_phishing"}
+{"text": "Hi Sam, let's sync on the release roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Hi Nina, let's sync on the release roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Reminder: Your dental checkup is confirmed for Tuesday at 2:30 PM. Reply C to confirm.", "label": 0, "source": "starter_benign"}
+{"text": "Congratulations! You have been selected for a $1000 Amazon gift card. Claim via https://bit.ly/amz-prize-claim-2026", "label": 1, "source": "starter_phishing"}
+{"text": "Security alert from Netflix: unauthorized login detected. Verify within 24 hours at http://netflix-card-update.buzz", "label": 1, "source": "starter_augmented"}
+{"text": "LinkedIn: You appeared in 14 searches. Confirm your credentials to view recruiter messages http://linkedln-profile-view.top", "label": 1, "source": "starter_phishing"}
+{"text": "Thanks for submitting your tax return. Reference your official portal directly for status updates.", "label": 0, "source": "starter_benign"}
+{"text": "Hi Priya, let's sync on the release roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Chase Fraud Alert: Suspicious sign-in detected. Confirm your password and PIN immediately: http://chase-verify-auth.xyz", "label": 1, "source": "starter_phishing"}
+{"text": "Binance Security Warning: API withdrawal requested. Cancel immediately by entering your seed phrase at http://binance-safe-cancel.ga", "label": 1, "source": "starter_phishing"}
+{"text": "Hi Elena, let's sync on the frontend roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Google Workspace Admin: Storage quota exceeded. Verify your account immediately at http://accounts-google-verify-session.cam", "label": 1, "source": "starter_phishing"}

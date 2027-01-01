@@ -1,0 +1,12 @@
+{"text": "Urgent: Chase account suspended. Confirm password immediately at http://chase-alert-login.xyz/verify", "label": 1, "source": "starter_augmented"}
+{"text": "Hi Alex, let's sync on the release roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Happy anniversary! Let's grab dinner at the Italian place downtown at 7 PM.", "label": 0, "source": "starter_benign"}
+{"text": "Hi Alex, let's sync on the security roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Final Notice from IRS: Tax penalty legal action pending. Submit your SSN and bank details at http://irs-refund-claim.top", "label": 1, "source": "starter_phishing"}
+{"text": "Netflix Billing Failed: Update your credit card and CVV within 12 hours to prevent cancellation http://netflix-billing-update.click", "label": 1, "source": "starter_phishing"}
+{"text": "Are we still meeting for coffee on Saturday morning around 9:30?", "label": 0, "source": "starter_benign"}
+{"text": "DHL Express: Package held at customs. Pay $2.95 delivery fee now: http://198.51.100.42/dhl-pay", "label": 1, "source": "starter_phishing"}
+{"text": "Python 3.13 release notes and documentation are live at https://docs.python.org/3/", "label": 0, "source": "starter_benign"}
+{"text": "URGENT: Your PayPal account has been limited. Verify within 24 hours at http://paypa1-security-check.tk/login", "label": 1, "source": "starter_phishing"}
+{"text": "Security alert from Apple: unauthorized login detected. Verify within 24 hours at http://appleid-verify-center.icu", "label": 1, "source": "starter_augmented"}
+{"text": "Order confirmation #88412: Two coffee mugs scheduled for standard ground shipping.", "label": 0, "source": "starter_benign"}

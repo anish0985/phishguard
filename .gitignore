@@ -1,0 +1,39 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Python / Backend
+backend/.venv/
+backend/venv/
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/dev_outbox.log
+backend/.pytest_cache/
+backend/.ruff_cache/
+backend/.mypy_cache/
+backend/*.egg-info/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/test-results/
+frontend/playwright-report/
+frontend/playwright/.cache/
+frontend/next-env.d.ts
+frontend/tsconfig.tsbuildinfo
+
+# ML raw datasets & temporary checkpoints (keep starter artifacts if small, ignore large raw downloads)
+ml_pipeline/datasets/raw/
+ml_pipeline/artifacts/distilbert/checkpoints/
+
+# OS & Editors
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

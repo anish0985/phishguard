@@ -1,0 +1,58 @@
+{"text": "Hi Sam, let's sync on the frontend roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "HR Payroll Update: Please review the attached bonus schedule and sign in with your corporate password http://payroll-portal-sso.work", "label": 1, "source": "starter_phishing"}
+{"text": "Hey team, standup is moved to 10:15 AM in Conference Room B. See you there!", "label": 0, "source": "starter_benign"}
+{"text": "Wells Fargo Alert: Your debit card was temporarily restricted. Reactivate now at http://wellsfarg0-alert-center.tk", "label": 1, "source": "starter_phishing"}
+{"text": "Security alert from Chase: unauthorized login detected. Verify within 24 hours at http://chase-alert-login.xyz", "label": 1, "source": "starter_augmented"}
+{"text": "FedEx Notification: Attempted delivery failed. Click below to reschedule and confirm card info http://fedex-parcel-fee.loan", "label": 1, "source": "starter_phishing"}
+{"text": "Check out the official FastAPI documentation here: https://fastapi.tiangolo.com/", "label": 0, "source": "starter_benign"}
+{"text": "Hi Sam, let's sync on the security roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Urgent: Netflix account suspended. Confirm password immediately at http://netflix-card-update.buzz/verify", "label": 1, "source": "starter_augmented"}
+{"text": "Hi Marcus, let's sync on the security roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Weekly digest: 4 new articles published in the engineering blog this week.", "label": 0, "source": "starter_benign"}
+{"text": "Final warning: Netflix billing failed. Update payment card now: http://netflix-card-update.buzz/billing", "label": 1, "source": "starter_augmented"}
+{"text": "Microsoft 365: Your password expires today. Click here to keep your same password: http://micr0soft-login.ml/auth", "label": 1, "source": "starter_phishing"}
+{"text": "Bank of America: Unusual wire transfer pending. Login to verify your account details at http://bankofamerica-secure-portal.buzz", "label": 1, "source": "starter_phishing"}
+{"text": "Free iPhone 16 Pro winner! Claim your reward before midnight by verifying address and card: http://claim-gift-today.buzz", "label": 1, "source": "starter_phishing"}
+{"text": "Thanks for ordering from Amazon. Your package has shipped; track it anytime inside the official Amazon app.", "label": 0, "source": "starter_benign"}
+{"text": "Urgent: PayPal account suspended. Confirm password immediately at http://paypa1-secure.tk/verify", "label": 1, "source": "starter_augmented"}
+{"text": "Note: Office Wi-Fi maintenance will occur Sunday between 2 AM and 4 AM.", "label": 0, "source": "starter_benign"}
+{"text": "Here is the grocery list for tonight: milk, sourdough bread, spinach, and olive oil.", "label": 0, "source": "starter_benign"}
+{"text": "Welcome to PhishGuard! Thank you for verifying your email address.", "label": 0, "source": "starter_benign"}
+{"text": "Coinbase Alert: Verify your identity immediately or your crypto wallet will be frozen http://co1nbase-kyc-update.xyz", "label": 1, "source": "starter_phishing"}
+{"text": "Final warning: Chase billing failed. Update payment card now: http://chase-alert-login.xyz/billing", "label": 1, "source": "starter_augmented"}
+{"text": "Your flight UA412 from SFO to SEA departs on time from Gate B14.", "label": 0, "source": "starter_benign"}
+{"text": "Hi Priya, let's sync on the frontend roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Final warning: Apple billing failed. Update payment card now: http://appleid-verify-center.icu/billing", "label": 1, "source": "starter_augmented"}
+{"text": "Weather alert: Light rain expected tonight between 8 PM and 11 PM.", "label": 0, "source": "starter_benign"}
+{"text": "Hi Alex, let's sync on the frontend roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Security alert from Microsoft: unauthorized login detected. Verify within 24 hours at http://micr0soft-support.top", "label": 1, "source": "starter_augmented"}
+{"text": "Great job on the product demo today! The client loved the interactive 3D shield.", "label": 0, "source": "starter_benign"}
+{"text": "Final warning: Amazon billing failed. Update payment card now: http://amaz0n-order-hold.click/billing", "label": 1, "source": "starter_augmented"}
+{"text": "Security alert from PayPal: unauthorized login detected. Verify within 24 hours at http://paypa1-secure.tk", "label": 1, "source": "starter_augmented"}
+{"text": "Apple ID Locked: Unauthorized access from unknown device. Unlock your iCloud at http://appleid-support-verify.icu", "label": 1, "source": "starter_phishing"}
+{"text": "Final warning: Microsoft billing failed. Update payment card now: http://micr0soft-support.top/billing", "label": 1, "source": "starter_augmented"}
+{"text": "Urgent: Microsoft account suspended. Confirm password immediately at http://micr0soft-support.top/verify", "label": 1, "source": "starter_augmented"}
+{"text": "Hi Priya, let's sync on the security roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Hi Elena, let's sync on the release roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Hi Elena, let's sync on the security roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Your monthly cloud invoice #INV-2026-09 is ready in your billing console.", "label": 0, "source": "starter_benign"}
+{"text": "Hi Nina, let's sync on the frontend roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Hi Nina, let's sync on the security roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Security breach detected on your GitHub SSH keys. Re-authenticate immediately at http://githu6-auth-check.top", "label": 1, "source": "starter_phishing"}
+{"text": "Security alert from Amazon: unauthorized login detected. Verify within 24 hours at http://amaz0n-order-hold.click", "label": 1, "source": "starter_augmented"}
+{"text": "Hi Marcus, let's sync on the frontend roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Stripe Payouts: Action required to avoid payout suspension. Confirm banking credentials http://stripe-connect-verify.icu", "label": 1, "source": "starter_phishing"}
+{"text": "Calendar Invite: Security Architecture Review — Thursday 11:00 AM - 12:00 PM.", "label": 0, "source": "starter_benign"}
+{"text": "WhatsApp Verification: Your account is scheduled for deactivation. Confirm OTP code at http://whatsapp-check-code.cf", "label": 1, "source": "starter_phishing"}
+{"text": "Your GitHub pull request #128 'Fix theme transition' was merged by anish.", "label": 0, "source": "starter_benign"}
+{"text": "Final warning: PayPal billing failed. Update payment card now: http://paypa1-secure.tk/billing", "label": 1, "source": "starter_augmented"}
+{"text": "URGENT CEO REQUEST: Are you at your desk? I need you to buy 5 Apple gift cards ASAP and send the codes.", "label": 1, "source": "starter_phishing"}
+{"text": "Can you review the Q3 architecture doc when you have a spare 15 minutes? https://docs.google.com/document/d/example", "label": 0, "source": "starter_benign"}
+{"text": "USPS Delivery Issue: Incomplete address. Update shipping info at https://tinyurl.com/usps-redeliver-now", "label": 1, "source": "starter_phishing"}
+{"text": "Mom: Running 10 minutes late because of traffic on Highway 101, start without me!", "label": 0, "source": "starter_benign"}
+{"text": "Hi Sarah, attached are the lecture slides from today's machine learning seminar.", "label": 0, "source": "starter_benign"}
+{"text": "Hi Marcus, let's sync on the release roadmap tomorrow at 3 PM.", "label": 0, "source": "starter_augmented"}
+{"text": "Urgent: Amazon account suspended. Confirm password immediately at http://amaz0n-order-hold.click/verify", "label": 1, "source": "starter_augmented"}
+{"text": "Urgent: Apple account suspended. Confirm password immediately at http://appleid-verify-center.icu/verify", "label": 1, "source": "starter_augmented"}
+{"text": "Your prescription is ready for pickup at the neighborhood pharmacy during regular hours.", "label": 0, "source": "starter_benign"}
+{"text": "Your parcel requires immediate customs clearance. Visit http://xn--dhl-track-9za.com/pay", "label": 1, "source": "starter_phishing"}
